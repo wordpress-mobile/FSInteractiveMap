@@ -1,7 +1,10 @@
 FSInteractiveMap
 ================
 
-This fork is used by [WordPress iOS](https://github.com/wordpress-mobile/WordPress-iOS). It required some bugfixes and unfortunately the original project doesn’t appear to be maintained.
+> [!WARNING]
+> This repository is archived and no longer maintained. WordPress iOS, its only user, now draws its country maps with its own view, so nothing depends on this fork.
+
+This fork was used by [WordPress iOS](https://github.com/wordpress-mobile/WordPress-iOS). It required some bugfixes and unfortunately the original project doesn’t appear to be maintained.
 
 ---
 
